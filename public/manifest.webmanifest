@@ -1,0 +1,21 @@
+{
+  "name": "AllergyCard & Xả Não AI",
+  "short_name": "AllergyCard",
+  "description": "Thẻ QR hồ sơ ăn uống 1 chạm và ứng dụng Xả não bằng giọng nói.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
